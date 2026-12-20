@@ -12,32 +12,29 @@
   </a>
 </p>
 
----
-
-- 💬 Ask me about **Flutter, Dart, GetX, BLoC, Firebase, Node.js/Express, MongoDB & Android TV apps**
-- 📱 Building production apps live on **Google Play** and the **App Store**
-- 📄 Published a research paper on **ML-based Music Categorization**
-- 🎓 MCA @ Graphic Era University | BCA @ Swami Rama Himalayan University
-- 📍 Bangalore, India
-- 💼 **Open to work:** Flutter / Android / Software Developer roles
-- 📫 How to reach me: [rohitrawatrr07@gmail.com](mailto:rohitrawatrr07@gmail.com)
-
-## 🔗 Connect with me
-
-<p align="left">
-  <a href="https://rohitrawatportolio.netlify.app/" target="_blank">
+<p align="center">
+  <a href="https://rohitrawatportolio.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/rohit-singh-rawat-789887367" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rohitrawatrr07@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/rohitrawatgopi" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Flutter developer with 1+ year of experience building and shipping mobile and TV apps. My apps are live on **Google Play** and the **App Store**, and I work across the Flutter UI, Firebase and Node.js backends.
+
+- 💼 **Currently:** Flutter Developer at Pearl Organisation (since Nov 2025)
+- 🚀 **Open to work:** Flutter, Android and Software Developer roles
+- 🎓 **Education:** MCA at Graphic Era University | BCA at Swami Rama Himalayan University
+- 📄 **Research:** Published a paper on [ML-based Music Categorization](https://doi.org/10.36948/ijfmr.2025.v07i03.48623)
+- 📍 **Location:** Bangalore, India
 
 ## 🛠️ Languages and Tools
 
@@ -51,13 +48,13 @@
 
 ## 🚀 Featured Apps
 
-| App | What it is | Platform |
-|-----|------------|----------|
-| **Triveni Connect** | Workforce management with real-time background location tracking and daily work reports | Android, iOS |
-| **Wise Player** | IPTV and media player with D-pad navigation | Android TV, Samsung Tizen |
-| **PlayNix** | Video player and playlist manager with TV remote support | Android TV |
-| **The Lab Casuals** | Clothing store app with GetX, Firebase, deep linking | Android |
-| **Ventoutt** | Mental wellness and coaching app with Agora video sessions | Android |
+| App | What it is | Platform | Link |
+|-----|------------|----------|------|
+| **Triveni Connect** | Workforce management with real-time background location tracking and daily work reports | Android, iOS | [Play Store](https://play.google.com/store/apps/details?id=com.triveniconnect.app) · [App Store](https://apps.apple.com/in/app/triveni-connect/id6775492644) |
+| **Wise Player** | IPTV and media player with D-pad navigation | Android TV, Samsung Tizen | [Play Store](https://play.google.com/store/apps/details?id=com.pearl.wisePlayer) |
+| **PlayNix** | Video player and playlist manager with TV remote support | Android TV | [Play Store](https://play.google.com/store/apps/details?id=com.pearl.video_player_) |
+| **The Lab Casuals** | Clothing store app with GetX, Firebase and deep linking | Android | [Play Store](https://play.google.com/store/apps/details?id=com.ankitaapparel.thelab) |
+| **Ventoutt** | Mental wellness and coaching app with Agora video sessions | Android | [Play Store](https://play.google.com/store/apps/details?id=com.pearl.ventoutt) |
 
 ## 📊 GitHub Stats
 
@@ -75,6 +72,14 @@
 </p>
 
 ---
+
+## 📫 Let's Connect
+
+Hiring for a Flutter or mobile role? Reach out through any of these:
+
+- 📧 **Email:** [rohitrawatrr07@gmail.com](mailto:rohitrawatrr07@gmail.com)
+- 💼 **LinkedIn:** [rohit-singh-rawat](https://www.linkedin.com/in/rohit-singh-rawat-789887367)
+- 🌐 **Portfolio:** [rohitrawatportolio.netlify.app](https://rohitrawatportolio.netlify.app)
 
 <p align="center">
   ⭐ Thanks for visiting! Let's build something great together. 🚀
