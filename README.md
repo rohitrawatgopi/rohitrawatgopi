@@ -14,7 +14,7 @@
 
 ---
 
-- 🌐 **Portfolio:** [YOUR-PORTFOLIO-LINK-HERE](https://rohitrawatportolio.netlify.app/)
+- 🌐 **Portfolio:** (https://rohitrawatportolio.netlify.app/)
 - 💬 Ask me about **Flutter, Dart, GetX, BLoC, Firebase, Node.js/Express, MongoDB & Android TV apps**
 - 📱 Building production apps live on **Google Play** and the **App Store**
 - 📄 Published a research paper on **ML-based Music Categorization**
