@@ -14,7 +14,7 @@
 
 ---
 
-- 🌐 **Portfolio:** [YOUR-PORTFOLIO-LINK-HERE](https://YOUR-PORTFOLIO-LINK-HERE)
+- 🌐 **Portfolio:** [YOUR-PORTFOLIO-LINK-HERE](https://rohitrawatportolio.netlify.app/)
 - 💬 Ask me about **Flutter, Dart, GetX, BLoC, Firebase, Node.js/Express, MongoDB & Android TV apps**
 - 📱 Building production apps live on **Google Play** and the **App Store**
 - 📄 Published a research paper on **ML-based Music Categorization**
@@ -26,7 +26,7 @@
 ## 🔗 Connect with me
 
 <p align="left">
-  <a href="https://YOUR-PORTFOLIO-LINK-HERE" target="_blank">
+  <a href="https://rohitrawatportolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
